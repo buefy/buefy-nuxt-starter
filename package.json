@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "buefy": "npm:@ntohq/buefy-next@^0.2.0",
-    "nuxt": "^3.13.2",
+    "nuxt": "^4.7.1",
     "vue": "latest",
     "vue-router": "latest"
   }

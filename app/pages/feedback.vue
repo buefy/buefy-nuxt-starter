@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { BSnackbar, BToast, useDialog, useLoading, useModal, useNotification, useSnackbar, useToast } from 'buefy'
-
 useHead({ title: 'Feedback' })
 
 // Buefy renders `message` and modal `content` strings as HTML.

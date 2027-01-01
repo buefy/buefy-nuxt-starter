@@ -27,7 +27,7 @@ npm test           # builds the app, then checks headers, the API and component 
 | `/layout` | Buttons, icons, images, carousel, collapse, theme switcher |
 | `/nuxt` | Nuxt's built-in components and `@nuxt/image` |
 
-Buefy components are registered globally in `app/plugins/buefy.ts`. `BToast` and `BSnackbar` are the exceptions: import them from `buefy`.
+[`@buefy/nuxt`](https://github.com/buefy/nuxt) sets up Buefy. Its components and composables such as `useToast()` work without imports, and components that you don't use stay out of the app's JavaScript. Set [Buefy's options](https://buefy.org/documentation/constructor-options) in `buefy.options` in `nuxt.config.ts`.
 
 ## Security
 

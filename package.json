@@ -15,9 +15,10 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@buefy/nuxt": "^0.1.0",
     "@mdi/font": "^7.4.47",
     "@nuxt/image": "^2.2.1",
-    "buefy": "3.3.2",
+    "buefy": "3.5.0",
     "nuxt": "^4.7.1",
     "nuxt-security": "^2.7.0",
     "vue": "^3.5.48",

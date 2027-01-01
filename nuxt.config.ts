@@ -1,10 +1,12 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-24',
-  modules: ['nuxt-security', '@nuxt/image'],
-  css: ['buefy/dist/css/buefy.css', '@mdi/font/css/materialdesignicons.css'],
-  build: {
-    transpile: ['buefy']
+  modules: ['@buefy/nuxt', 'nuxt-security', '@nuxt/image'],
+  css: ['@mdi/font/css/materialdesignicons.css'],
+  buefy: {
+    // Applies the saved theme before the page is shown.
+    theme: true,
+    options: { defaultIconPack: 'mdi' }
   },
   experimental: {
     // Only used by /nuxt. Turn these off if you do not need them.

@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { useToast } from 'buefy'
-
 useHead({ title: 'Forms' })
 
 const toast = useToast()

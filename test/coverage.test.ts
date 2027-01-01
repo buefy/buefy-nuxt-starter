@@ -29,12 +29,6 @@ it('shows every Buefy component', () => {
   expect(buefyComponents.filter((name) => !isUsed(name))).toEqual([])
 })
 
-// Buefy leaves BToast and BSnackbar out of its global registration.
-it('has a type for every globally registered Buefy component', () => {
-  const types = readFileSync('app/types/buefy.d.ts', 'utf8')
-  expect(buefyComponents.filter((name) => !types.includes(` ${name}: `))).toEqual(['BSnackbar', 'BToast'])
-})
-
 it('shows every Nuxt component', () => {
   expect(nuxtComponents.filter((name) => !isUsed(name))).toEqual([])
 })

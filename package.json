@@ -32,10 +32,13 @@
   },
   "overrides": {
     "@mapbox/node-pre-gyp": {
-      "tar": "^8.2.1"
+      "tar": "^8.2.2"
+    },
+    "@vercel/nft": {
+      "glob": "^15.0.14"
     },
     "readdir-glob": {
-      "minimatch": "^11.0.23"
+      "minimatch": "^11.0.25"
     }
   }
 }

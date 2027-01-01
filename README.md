@@ -55,4 +55,4 @@ Keep the wrapper: toasts and snackbars move their own element when they open, wh
 
 ### Dependency overrides
 
-`package.json` overrides `tar` and `minimatch` for two build-time dependencies of Nitro whose own ranges still allow only vulnerable versions. Remove each override once `npm audit` stays clean without it.
+`package.json` overrides `glob`, `minimatch` and `tar` for build-time dependencies of Nitro whose own ranges still allow vulnerable versions. Remove each override once `npm audit` stays clean without it.

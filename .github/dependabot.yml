@@ -8,6 +8,10 @@ updates:
     cooldown:
       default-days: 7
       exclude: [buefy]
+    # vue-tsc doesn't work with TypeScript 7 yet. Remove this once it does.
+    ignore:
+      - dependency-name: typescript
+        versions: ['>=7']
     groups:
       minor-and-patch:
         update-types: [minor, patch]
